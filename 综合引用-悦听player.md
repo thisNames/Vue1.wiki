@@ -38,7 +38,7 @@
 
 ---
 ## 引入 Vue 、 axios
-* 这里使用的是本地的 Vue.js，下载地址：https://v1-cn.vuejs.org/guide/installation.html
+* 这里使用的是本地的 Vue.js，[下载地址](https://v1-cn.vuejs.org/guide/installation.html)
 ``` html
 <!-- <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script> -->
 <script src="../../../dist/vue.js"></script>
