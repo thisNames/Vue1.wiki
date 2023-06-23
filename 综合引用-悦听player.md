@@ -45,8 +45,6 @@
 <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
 ```
 ## 引入 CSS
-<font size=4><a href='javascript:0'>CSS 代码暂无</a></font>
-
 ---
 
 ## 分析结构
